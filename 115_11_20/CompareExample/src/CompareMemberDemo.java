@@ -8,10 +8,10 @@
 public class CompareMemberDemo {
     // main：程式進入點。兩位 VIP 各購物 85 元並領取一次加贈，再印出點數與獎勵次數。
     public static void main(String[] args) {
-        System.out.println("--- 繼承版 StandaloneVipMember ---");
-        StandaloneVipMember inherited = new StandaloneVipMember("Bob");
+        System.out.println("--- 繼承版 VipMember ---");
+        VipMember inherited = new VipMember("Bob");
         inherited.buy(85);
-        inherited.claimBonus ();
+        inherited.claimBonus();
         System.out.println("點數=" + inherited.getPoints() + ", 獎勵次數=" + inherited.getBonusCount());
 
         System.out.println("--- 不用繼承版 StandaloneVipMember ---");
